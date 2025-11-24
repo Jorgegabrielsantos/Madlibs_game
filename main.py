@@ -1,0 +1,10 @@
+adjective1 = input("Write an adjective: ")
+noun1 = input("Write a noun: ")
+adjective2 = input("Write another adjective: ")
+adjective3 = input("Another: ")
+verb1 = input("Write a verb: ")
+
+print(f"Today I went to a {adjective1} zoo.")
+print(f"Then I saw {noun1}.")
+print(f"{noun1} was {adjective2} and {verb1} with me.")
+print(f"I was {adjective3}.")
